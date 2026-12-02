@@ -1,0 +1,15 @@
+aroma_id,aroma_name,family,applications,price_eur,lead_time_days,thermal_stability,application_count,lead_time_category
+AR001,Vanille,Gourmand,boulangerie; Produits laitiers,12.5,14,oui,2,Moyen (11 a 20 jours)
+AR002,Citron vert,Agrumes,boissons; confiserie,10.0,9,non,2,Court (10 jours ou moins)
+AR003,Fraise,Fruité,boissons; yaourts,8.75,12,oui,2,Moyen (11 a 20 jours)
+AR004,Caramel,Gourmand,boulangerie; confiserie,11.0,18,oui,2,Moyen (11 a 20 jours)
+AR005,Cacao,Gourmand,boulangerie; boissons,15.2,21,oui,2,Long (plus de 20 jours)
+AR006,Orange,Agrumes,boulangerie; boissons,9.5,10,non,2,Court (10 jours ou moins)
+AR007,Menthe,Frais,confiserie; boissons,7.8,8,oui,2,Court (10 jours ou moins)
+AR008,Beurre,Lacté,boulangerie; produits laitiers,13.0,16,oui,2,Moyen (11 a 20 jours)
+AR009,Pomme,Fruité,boissons; boulangerie,8.2,11,non,2,Moyen (11 a 20 jours)
+AR010,Fleur d'oranger,Floral,boulangerie; boissons,10.8,13,oui,2,Moyen (11 a 20 jours)
+AR011,Noisette,Gourmand,boulangerie; confiserie,14.5,20,oui,2,Moyen (11 a 20 jours)
+AR012,Melon,Fruité,boissons,9.2,15,non,1,Moyen (11 a 20 jours)
+AR013,Arôme sans famille,,boissons,,,,1,
+AR014,Poivre,Épicé,plats cuisinés,,,non,1,
